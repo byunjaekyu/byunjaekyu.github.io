@@ -2,6 +2,7 @@
 title: '리터칭: 지우기를 위한 드로잉'
 year: 2025
 medium: 3ch Video Installation
+video: 'https://vimeo.com/1257544785'
 
 cover: main.jpg
 cover_width: 75%
